@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+// @ts-expect-error - side-effect import of global CSS file
 import "./globals.css";
 import Script from "next/script";
 import { ThemeProvider } from "next-themes";
